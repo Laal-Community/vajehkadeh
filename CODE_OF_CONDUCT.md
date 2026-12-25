@@ -1,8 +1,8 @@
-# Code of Conduct — Vajeyab
+# Code of Conduct — Vajehkadeh
 
 ## Our Commitment
 
-We are committed to providing a welcoming, respectful, and inclusive environment for everyone contributing to or interacting with Vajeyab.
+We are committed to providing a welcoming, respectful, and inclusive environment for everyone contributing to or interacting with Vajehkadeh.
 
 We welcome contributions regardless of experience, background, nationality, gender, identity, beliefs, or personal circumstances.
 
@@ -47,10 +47,10 @@ All reports will be handled as respectfully and confidentially as reasonably pos
 
 ## Scope
 
-This Code of Conduct applies to all Vajeyab project spaces, including GitHub repositories, discussions, pull requests, issues, and other community-related interactions.
+This Code of Conduct applies to all Vajehkadeh project spaces, including GitHub repositories, discussions, pull requests, issues, and other community-related interactions.
 
 ## Acknowledgment
 
-By participating in Vajeyab, you agree to follow this Code of Conduct.
+By participating in Vajehkadeh, you agree to follow this Code of Conduct.
 
 We believe open-source projects should be built through respect, collaboration, and shared responsibility.

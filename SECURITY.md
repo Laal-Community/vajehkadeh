@@ -1,10 +1,10 @@
-# Security Policy — Vajeyab
+# Security Policy — Vajehkadeh
 
-The security of Vajeyab and its users is important to us.
+The security of Vajehkadeh and its users is important to us.
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in Vajeyab, please report it responsibly.
+If you discover a security vulnerability in Vajehkadeh, please report it responsibly.
 
 ### Preferred Reporting Method
 
@@ -43,6 +43,6 @@ However, response times, remediation timelines, and security updates are not gua
 
 Please allow the maintainers reasonable time to investigate and address reported vulnerabilities before publicly disclosing them.
 
-We appreciate responsible disclosure and the effort you make to protect Vajeyab and its users.
+We appreciate responsible disclosure and the effort you make to protect Vajehkadeh and its users.
 
-Thank you for helping keep Vajeyab secure.
+Thank you for helping keep Vajehkadeh secure.
