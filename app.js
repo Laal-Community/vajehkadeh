@@ -183,6 +183,9 @@ async function init() {
     totalWords.textContent = faNum(dictionary.length);
     renderFilters();
     renderWordOfDay();
+    // ?q=word (used by Zirak Khan and other Laal apps) opens the site searching for that word.
+    const q = new URLSearchParams(location.search).get("q");
+    if (q) searchInput.value = q;
     renderWords();
   } catch (error) {
     console.error(error);
